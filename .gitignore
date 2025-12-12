@@ -1,0 +1,20 @@
+
+# OS junk
+.DS_Store
+__MACOSX/
+
+# WordPress uploads (usually huge)
+uploads/
+
+# Environment / secrets
+.env
+wp-config.php
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+database.sql
+
